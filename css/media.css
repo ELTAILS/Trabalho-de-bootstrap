@@ -1,0 +1,17 @@
+@media (max-width: 992px) {
+  .header img {
+    width: 70px;
+  }
+
+  .header form {
+    margin-top: 10px;
+  }
+
+  .navbar-nav {
+    text-align: center;
+  }
+
+  div#carouselExampleIndicators {
+    display: none;
+}
+}

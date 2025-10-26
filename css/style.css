@@ -1,0 +1,225 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+  padding-top: 2rem;
+}
+
+/* header */
+
+.header img {
+  width: 90px;
+  border-radius: 0.4rem;
+}
+
+.header {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  background-color: #ddd;
+  position: fixed;
+  top:0;
+  z-index: 1000;
+}
+
+.header .nav-link {
+  color: #111 !important;
+  font-weight: 500;
+  transition: ease-in-out 0.4s;
+}
+
+.header .nav-link:hover {
+  color: #3980dd !important;
+}
+
+.header .btn-outline-success {
+  border-color: #3980dd;
+  color: #3980dd;
+}
+
+.header .btn-outline-success:hover {
+  background-color: #3980dd;
+  color: white;
+}
+
+.header input {
+  padding: 0.5rem 2rem;
+}
+
+/* Footer */
+
+footer {
+  background-color: #222;
+  color: #fff;
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+}
+
+footer img {
+  max-width: 200px;
+  border-radius: 0.5rem;
+}
+
+.redesSociais ul{
+  list-style: none;
+}
+
+.redesSociais ul li{
+  display: inline;
+  font-size: 1.5rem;
+}
+
+.redesSociais ul li a {
+  color: #fff;
+  transition: ease-in-out 0.4s;
+}
+
+.redesSociais ul li a:hover {
+  color: #3980dd;
+}
+
+.footerMensagen p {
+  text-align: justify;
+}
+
+footer hr {
+  padding: 0.5rem;
+}
+
+/* carrossel */
+#carouselExampleIndicators {
+  margin-top: 4rem;
+  max-height: 400px;
+  overflow: hidden;
+  border-radius: 0.5rem;
+  margin-bottom: 2rem;
+}
+
+.carousel-inner img {
+  height: 400px;
+  object-fit: cover;
+  filter: grayscale(80%);
+  transition: all 0.6s ease;
+}
+
+.carousel-inner img:hover {
+  filter: grayscale(0%) brightness(1.1);
+}
+
+.carousel-indicators button {
+  background-color: #999;
+}
+
+.carousel-indicators .active {
+  background-color: #0056b3;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  filter: invert(1);
+}
+
+/*  Main  */
+main {
+  width: 90%;
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 2rem;
+}
+
+main h1, main h2, main p {
+  text-align: center;
+  color: #222;
+}
+
+/* Contéudo do home */
+
+.conteudoHome h1:hover, .conteudoHome h2:hover{
+  text-decoration: underline;
+}
+
+.conteudoHome .cardHome {
+  font-size: 1.5rem;
+  border: 4px solid #3980dd;
+  padding: 0.5rem 2rem;
+  margin-left: 0.5rem;
+  margin-right: 0.5rem;
+  border-radius: 1rem;
+  transition: ease-in-out 0.4s;
+}
+
+.container {
+  margin-top: 3rem;
+}
+
+.conteudoHome .cardHome:hover {
+  transform: scale(1.03);
+}
+
+.cardMain {
+  margin-top: 2rem;
+}
+
+.cardMain h1 {
+  margin-bottom: 2rem;
+}
+
+/* pagina produtos */
+
+body {
+    background-color: #f8f9fa;
+}
+
+h1 {
+    font-weight: 700;
+}
+
+.card {
+    border-radius: 12px;
+    transition: all 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.card img {
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+    height: 180px;
+    object-fit: cover;
+}
+
+.price {
+    color: #28a745;
+}
+
+/* produto */
+
+.cardProduto img {
+  max-width: 300px;
+  transition: ease-in-out 0.4s;
+}
+
+.cardProduto img:hover {
+  transform: scale(1.03);
+}
+
+.col-md-4 {
+  margin: auto;
+}
+
+.row.g-0 {
+  text-align: center;
+  padding: 2rem;
+}
+
+/* Cadastro*/
+
+label {
+  margin-top: 10px;
+}

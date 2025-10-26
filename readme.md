@@ -1,0 +1,2 @@
+WinVolt Tech é um projeto desenvolvido em equipe com o objetivo de praticar e aplicar conceitos de PHP dentro do HTML5, CSS e Bootstrap.
+O site simula uma empresa fictícia de tecnologia, com foco em venda e manutenção de notebooks, oferecendo uma navegação moderna, responsiva e intuitiva.
